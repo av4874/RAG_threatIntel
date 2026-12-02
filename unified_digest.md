@@ -112,6 +112,20 @@
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-125160 - TYPO3 TYPO3 CMS
+**Vulnerability:** TYPO3 CMS Information Disclosure Vulnerability
+
+**MITRE CWE:** CWE-209
+
+**References:** https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125160
+
+### CVE-2026-61500 - Rejetto HTTP File Server (HFS)
+**Vulnerability:** Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
+
+**MITRE CWE:** CWE-338
+
+**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/rejetto/hfs/releases/tag/v3.2.1 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-61500
+
 ### CVE-2026-120705 - OSGeo GeoServer
 **Vulnerability:** OSGeo GeoServer XML Injection Vulnerability
 
@@ -307,17 +321,3 @@
 **MITRE CWE:** CWE-140
 
 **References:** https://forums.unrealircd.org/viewtopic.php?t=9487 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-114713
-
-### CVE-2026-123039 - Check Point Multiple Products
-**Vulnerability:** Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability
-
-**MITRE CWE:** CWE-732, CWE-862
-
-**References:** https://support.checkpoint.com/results/sk/sk1000362 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123039
-
-### CVE-2026-124194 - Microsoft Office
-**Vulnerability:** Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability
-
-**MITRE CWE:** CWE-356
-
-**References:** https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194 ; https://nvd.nist.gov/vuln/detail/CVE-2026-124194
