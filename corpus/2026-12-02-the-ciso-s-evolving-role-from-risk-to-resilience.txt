@@ -1,0 +1,4 @@
+TITLE: The CISO's Evolving Role: From Risk to Resilience
+SOURCE: https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience
+---
+In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.

@@ -1,0 +1,4 @@
+TITLE: Pro-Iran Adversary Builds Attack Platform to Target US Water Systems
+SOURCE: https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems
+---
+CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.

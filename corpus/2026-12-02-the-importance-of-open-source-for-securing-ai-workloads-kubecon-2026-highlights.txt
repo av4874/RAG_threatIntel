@@ -1,0 +1,4 @@
+TITLE: The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights
+SOURCE: https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026
+---
+Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.

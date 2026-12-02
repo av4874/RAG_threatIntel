@@ -1,0 +1,4 @@
+TITLE: Proofpoint's Varonis Bet Hinges on Taming AI Agents
+SOURCE: https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents
+---
+The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.
