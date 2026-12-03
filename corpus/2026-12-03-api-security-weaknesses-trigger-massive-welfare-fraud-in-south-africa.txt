@@ -1,0 +1,4 @@
+TITLE: API Security Weaknesses Trigger Massive Welfare Fraud in South Africa
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa
+---
+Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.

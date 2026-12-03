@@ -1,0 +1,4 @@
+TITLE: Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP
+SOURCE: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+---
+AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.
