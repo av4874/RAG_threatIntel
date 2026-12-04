@@ -1,0 +1,6 @@
+TITLE: Patches Take Weeks, Here's What to Do Until Then
+SOURCE: https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
+---
+When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.
+
+Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point

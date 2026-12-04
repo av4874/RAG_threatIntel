@@ -1,0 +1,4 @@
+TITLE: Game Consoles, Smartwatches Lurk on Critical Networks
+SOURCE: https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks
+---
+A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.
