@@ -112,6 +112,13 @@
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-87887 - Acronis Acronis Backup
+**Vulnerability:** Acronis Acronis Backup Incorrect Authorization Vulnerability
+
+**MITRE CWE:** CWE-863
+
+**References:** https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887
+
 ### CVE-2026-125160 - TYPO3 TYPO3 CMS
 **Vulnerability:** TYPO3 CMS Information Disclosure Vulnerability
 
@@ -314,10 +321,3 @@
 **MITRE CWE:** CWE-502, CWE-94
 
 **References:** https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-115731
-
-### CVE-2026-114713 - UnrealIRCd UnrealIRCd
-**Vulnerability:** UnrealIRCd Improper Neutralization of Delimiters Vulnerability
-
-**MITRE CWE:** CWE-140
-
-**References:** https://forums.unrealircd.org/viewtopic.php?t=9487 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-114713
