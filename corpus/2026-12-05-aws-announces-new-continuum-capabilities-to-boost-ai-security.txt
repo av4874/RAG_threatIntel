@@ -1,0 +1,4 @@
+TITLE: AWS Announces New Continuum Capabilities to Boost AI Security
+SOURCE: https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent
+---
+At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.

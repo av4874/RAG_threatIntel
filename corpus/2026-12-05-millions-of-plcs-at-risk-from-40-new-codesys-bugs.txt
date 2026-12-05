@@ -1,0 +1,4 @@
+TITLE: Millions of PLCs At Risk From 40 New CODESYS Bugs
+SOURCE: https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
+---
+Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.
