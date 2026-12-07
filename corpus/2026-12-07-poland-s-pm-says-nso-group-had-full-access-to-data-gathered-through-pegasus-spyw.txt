@@ -1,0 +1,6 @@
+TITLE: Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware
+SOURCE: https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
+---
+Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
+
+"Poland was ruled for years by an organized criminal group," Tusk wrote in an X post, referring to the Law and Justice (
