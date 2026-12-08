@@ -1,0 +1,4 @@
+TITLE: CISA Adds Critical Azure API Flaw to KEV Catalog
+SOURCE: https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
+---
+Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.

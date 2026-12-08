@@ -1,0 +1,4 @@
+TITLE: FBI: Artex Won't Wait for Human-Speed Containment Measures
+SOURCE: https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures
+---
+A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.

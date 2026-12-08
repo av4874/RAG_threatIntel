@@ -1,0 +1,4 @@
+TITLE: Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps
+SOURCE: https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps
+---
+The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.
