@@ -1,0 +1,4 @@
+TITLE: Linux Bug Enables Sandbox Escape in Claude Cowork
+SOURCE: https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork
+---
+Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.

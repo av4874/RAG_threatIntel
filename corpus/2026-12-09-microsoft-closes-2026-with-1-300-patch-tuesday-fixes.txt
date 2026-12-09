@@ -1,0 +1,4 @@
+TITLE: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+SOURCE: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
+---
+December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;

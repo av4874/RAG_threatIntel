@@ -1,0 +1,4 @@
+TITLE: Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem
+SOURCE: https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
+---
+Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.

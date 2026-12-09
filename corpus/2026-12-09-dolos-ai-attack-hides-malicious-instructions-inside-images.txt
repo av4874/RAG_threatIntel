@@ -1,0 +1,4 @@
+TITLE: 'Dolos' AI Attack Hides Malicious Instructions Inside Images
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images
+---
+The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.
