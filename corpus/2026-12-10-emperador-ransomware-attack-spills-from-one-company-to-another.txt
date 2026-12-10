@@ -1,0 +1,4 @@
+TITLE: Emperador Ransomware Attack Spills From One Company to Another
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another
+---
+The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.

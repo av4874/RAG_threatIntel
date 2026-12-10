@@ -1,0 +1,4 @@
+TITLE: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+---
+The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.
