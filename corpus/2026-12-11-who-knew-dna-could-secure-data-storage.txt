@@ -1,0 +1,4 @@
+TITLE: Who Knew DNA Could Secure Data Storage?
+SOURCE: https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage
+---
+New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.

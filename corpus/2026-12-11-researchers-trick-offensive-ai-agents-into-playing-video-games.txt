@@ -1,0 +1,4 @@
+TITLE: Researchers Trick Offensive AI Agents Into Playing Video Games
+SOURCE: https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+---
+The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.

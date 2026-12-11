@@ -1,0 +1,8 @@
+TITLE: Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud
+SOURCE: https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html
+---
+Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.
+
+The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.
+
+It is also

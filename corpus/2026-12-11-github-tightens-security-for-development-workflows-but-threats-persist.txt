@@ -1,0 +1,4 @@
+TITLE: GitHub Tightens Security For Development Workflows, But Threats Persist
+SOURCE: https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist
+---
+Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.
