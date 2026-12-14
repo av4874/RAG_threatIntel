@@ -1,0 +1,4 @@
+TITLE: Shai-Hulud Returns, This Time Targeting AI Agents
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
+---
+A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.

@@ -1,0 +1,6 @@
+TITLE: Your CI/CD Pipeline Has Production Access. Who Controls It?
+SOURCE: https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html
+---
+CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.
+
+A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component
