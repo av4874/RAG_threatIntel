@@ -1,0 +1,8 @@
+TITLE: Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
+SOURCE: https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
+---
+An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.
+
+Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.
+
+Whether the attacker obtained any secret is unresolved. No tampered software release has turned

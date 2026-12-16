@@ -1,0 +1,4 @@
+TITLE: 'Operation Fake Badge' Targets Israelis for Remote System Takeover
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover
+---
+The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.

@@ -1,0 +1,4 @@
+TITLE: Privacy Is Hard. NIST Updates Framework to Make It Easier
+SOURCE: https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help
+---
+Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.
