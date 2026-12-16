@@ -1,0 +1,4 @@
+TITLE: LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses
+---
+Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.

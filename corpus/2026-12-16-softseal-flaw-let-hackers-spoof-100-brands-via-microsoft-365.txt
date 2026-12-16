@@ -1,0 +1,4 @@
+TITLE: 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365
+SOURCE: https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365
+---
+Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.

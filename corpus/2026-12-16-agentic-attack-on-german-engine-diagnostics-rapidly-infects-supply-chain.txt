@@ -1,0 +1,4 @@
+TITLE: Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain
+SOURCE: https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain
+---
+Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.
