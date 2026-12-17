@@ -1,0 +1,4 @@
+TITLE: RandReaper UEFI Wiper Targets Israeli Security Ecosystem
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem
+---
+An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.

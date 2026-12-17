@@ -1,0 +1,4 @@
+TITLE: UAE, Saudi Institutions Targeted by Hackers for Hire
+SOURCE: https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire
+---
+A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.
