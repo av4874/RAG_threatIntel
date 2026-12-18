@@ -92,6 +92,27 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG)
+**Vulnerability:** Barracuda Email Security Gateway OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78, CWE-306
+
+**References:** https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754
+
+### CVE-2026-154269 - Drupal Core
+**Vulnerability:** Drupal Core Missing Authorization Vulnerability
+
+**MITRE CWE:** CWE-862
+
+**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269
+
+### CVE-2026-133146 - Ping Identity PingAM
+**Vulnerability:** Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
+
+**MITRE CWE:** CWE-184
+
+**References:** https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146
+
 ### CVE-2022-32793 - Apple Multiple Products
 **Vulnerability:** Apple Multiple Products Out-of-Bounds Write Vulnerability
 
@@ -280,24 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-287
 
 **References:** https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577
-
-### CVE-2026-0342 - Palo Alto Networks PAN-OS
-**Vulnerability:** Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
-
-**MITRE CWE:** CWE-347
-
-**References:** https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342
-
-### CVE-2026-105519 - Microsoft Windows
-**Vulnerability:** Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
-
-**MITRE CWE:** CWE-41
-
-**References:** https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519
-
-### CVE-2026-142748 - Microsoft .NET Framework (RANSOMWARE-LINKED)
-**Vulnerability:** Microsoft .NET Framework Code Injection Vulnerability
-
-**MITRE CWE:** CWE-94
-
-**References:** https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748
