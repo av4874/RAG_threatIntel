@@ -92,6 +92,76 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-152070 - Acronis Acronis Backup
+**Vulnerability:** Acronis Backup Improper Authorization Vulnerability
+
+**MITRE CWE:** CWE-863
+
+**References:** https://security-advisory.acronis.com/advisories/SEC-12765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152070
+
+### CVE-2026-152079 - Acronis Acronis Backup
+**Vulnerability:** Acronis Backup OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://security-advisory.acronis.com/advisories/SEC-12778 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152079
+
+### CVE-2026-146888 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146888
+
+### CVE-2026-146879 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab Use of Hard-coded Credentials Vulnerability
+
+**MITRE CWE:** CWE-798
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879
+
+### CVE-2026-146868 - Mitel MiCollab and MiVoice
+**Vulnerability:** Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
+
+**MITRE CWE:** CWE-434
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146868
+
+### CVE-2026-146859 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146859
+
+### CVE-2026-146857 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab SQL Injection Vulnerability
+
+**MITRE CWE:** CWE-89
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146857
+
+### CVE-2026-155117 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab Untrusted Search Path Vulnerability
+
+**MITRE CWE:** CWE-426
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117
+
+### CVE-2026-155111 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability
+
+**MITRE CWE:** CWE-1188
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111
+
+### CVE-2026-155112 - Mitel MiCollab
+**Vulnerability:** Mitel MiCollab OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155112
+
 ### CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG)
 **Vulnerability:** Barracuda Email Security Gateway OS Command Injection Vulnerability
 
@@ -231,73 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-287, CWE-306
 
 **References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-37152
-
-### CVE-2023-45648 - Apache Tomcat
-**Vulnerability:** Apache Tomcat Improper Input Validation Vulnerability
-
-**MITRE CWE:** CWE-20
-
-**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://tomcat.apache.org/security-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-45648
-
-### CVE-2022-0342 - Zyxel Multiple Firewalls
-**Vulnerability:** Zyxel Multiple Firewalls Improper Authentication Vulnerability
-
-**MITRE CWE:** CWE-287
-
-**References:** https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-0342
-
-### CVE-2026-142383 - Fortinet FortiWeb
-**Vulnerability:** Fortinet FortiWeb Path Traversal Vulnerability
-
-**MITRE CWE:** CWE-22
-
-**References:** https://www.fortiguard.com/psirt/FG-IR-26-280 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142383
-
-### CVE-2026-131524 - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software
-**Vulnerability:** Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability
-
-**MITRE CWE:** CWE-122
-
-**References:** https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131524
-
-### CVE-2026-145705 - Microsoft Windows
-**Vulnerability:** Microsoft Windows Out-of-bounds Read Vulnerability
-
-**MITRE CWE:** CWE-125
-
-**References:** https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145705
-
-### CVE-2026-142119 - ONLYOFFICE Workspace
-**Vulnerability:** ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
-
-**MITRE CWE:** CWE-345, CWE-502
-
-**References:** https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142119
-
-### CVE-2026-123903 - Broadcom VMware vCenter Server
-**Vulnerability:** Broadcom VMware vCenter Server Improper Authentication Vulnerability
-
-**MITRE CWE:** CWE-287
-
-**References:** https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903
-
-### CVE-2026-140097 - Vite Vite
-**Vulnerability:** Vite Improper Encoding or Escaping of Output Vulnerability
-
-**MITRE CWE:** CWE-116
-
-**References:** This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097
-
-### CVE-2026-136858 - JetBrains TeamCity
-**Vulnerability:** JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
-
-**MITRE CWE:** CWE-639
-
-**References:** https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136858
-
-### CVE-2026-147577 - Fortinet FortiAnalyzer and FortiManager
-**Vulnerability:** Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
-
-**MITRE CWE:** CWE-287
-
-**References:** https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577
