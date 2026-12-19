@@ -1,0 +1,4 @@
+TITLE: Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack
+SOURCE: https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack
+---
+Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.
