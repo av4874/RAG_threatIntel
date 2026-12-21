@@ -1,0 +1,4 @@
+TITLE: How CISOs Are Compressing Post-Quantum Migration Plans
+SOURCE: https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans
+---
+Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.

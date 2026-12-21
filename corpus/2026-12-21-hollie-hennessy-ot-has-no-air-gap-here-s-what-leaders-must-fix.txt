@@ -1,0 +1,4 @@
+TITLE: Hollie Hennessy: OT has no air gap. Here's what leaders must fix
+SOURCE: https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix
+---
+Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.
