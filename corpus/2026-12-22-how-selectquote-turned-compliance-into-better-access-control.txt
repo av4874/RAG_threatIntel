@@ -1,0 +1,4 @@
+TITLE: How SelectQuote Turned Compliance Into Better Access Control
+SOURCE: https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control
+---
+Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.
