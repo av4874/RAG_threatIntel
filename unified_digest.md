@@ -92,6 +92,20 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-138442 - ServiceNow ServiceNow AI Platform
+**Vulnerability:** ServiceNow AI Platform Unsafe Reflection Vulnerability
+
+**MITRE CWE:** CWE-470
+
+**References:** https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442
+
+### CVE-2026-145459 - Apple iOS and iPadOS
+**Vulnerability:** Apple iOS and iPadOS SQL Injection Vulnerability
+
+**MITRE CWE:** CWE-89
+
+**References:** https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459
+
 ### CVE-2026-152070 - Acronis Acronis Backup
 **Vulnerability:** Acronis Backup Improper Authorization Vulnerability
 
@@ -287,17 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-116
 
 **References:** https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474
-
-### CVE-2024-25608 - Liferay Portal and DXP
-**Vulnerability:** Liferay Portal and DXP Open Redirect Vulnerability
-
-**MITRE CWE:** CWE-601
-
-**References:** https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-25608
-
-### CVE-2024-37152 - Argo Project Argo CD
-**Vulnerability:** Argo Project Argo CD Improper Authentication Vulnerability
-
-**MITRE CWE:** CWE-287, CWE-306
-
-**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-37152
