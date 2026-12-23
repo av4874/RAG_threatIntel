@@ -1,0 +1,4 @@
+TITLE: Zero-Click RCE Chain Opens Devices to Takeover via Google Messages
+SOURCE: https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+---
+A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
