@@ -1,0 +1,4 @@
+TITLE: 'SyncPress' Campaign Kicks Off WordPress Attackapalooza
+SOURCE: https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza
+---
+A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.
