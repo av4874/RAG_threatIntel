@@ -92,6 +92,34 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-156442 - Quantum CatDV
+**Vulnerability:** Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
+
+**MITRE CWE:** CWE-89
+
+**References:** https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442
+
+### CVE-2026-156441 - Quantum CatDV
+**Vulnerability:** Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
+
+**MITRE CWE:** CWE-306
+
+**References:** https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441
+
+### CVE-2026-125615 - Six Apart Movable Type
+**Vulnerability:** Six Apart Movable Type OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615
+
+### CVE-2026-144980 - Six Apart Movable Type
+**Vulnerability:** Six Apart Movable Type Observable Discrepancy Vulnerability
+
+**MITRE CWE:** CWE-203
+
+**References:** https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980
+
 ### CVE-2026-138442 - ServiceNow ServiceNow AI Platform
 **Vulnerability:** ServiceNow AI Platform Unsafe Reflection Vulnerability
 
@@ -273,31 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-79
 
 **References:** https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576
-
-### CVE-2025-4123 - Grafana Grafana
-**Vulnerability:** Grafana Cross-Site Scripting and Open Redirect Vulnerability
-
-**MITRE CWE:** CWE-79, CWE-601
-
-**References:** https://grafana.com/security/security-advisories/cve-2025-4123/ ; https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4123
-
-### CVE-2025-4388 - Liferay Portal and DXP
-**Vulnerability:** Liferay Portal and DXP Cross-Site Scripting Vulnerability
-
-**MITRE CWE:** CWE-79
-
-**References:** https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388
-
-### CVE-2025-46337 - ADOdb ADOdb
-**Vulnerability:** ADOdb SQL Injection Vulnerability
-
-**MITRE CWE:** CWE-89
-
-**References:** https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-46337
-
-### CVE-2024-38474 - Apache HTTP Server
-**Vulnerability:** Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
-
-**MITRE CWE:** CWE-116
-
-**References:** https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474
