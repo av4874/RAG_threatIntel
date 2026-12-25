@@ -1,0 +1,6 @@
+TITLE: Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+SOURCE: https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+---
+An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
+
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices

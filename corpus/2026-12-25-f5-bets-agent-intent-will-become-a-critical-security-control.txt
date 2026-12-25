@@ -1,0 +1,4 @@
+TITLE: F5 Bets Agent Intent Will Become a Critical Security Control
+SOURCE: https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control
+---
+While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.

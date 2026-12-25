@@ -1,0 +1,4 @@
+TITLE: The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting
+SOURCE: https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting
+---
+Security culture works best when the dull, essential routines become the easiest thing for people to do.

@@ -1,0 +1,4 @@
+TITLE: As AI Finds More Flaws, Insurers Debate the Breach Risk
+SOURCE: https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk
+---
+The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.

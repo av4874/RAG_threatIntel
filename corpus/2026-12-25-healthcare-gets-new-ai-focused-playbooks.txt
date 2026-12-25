@@ -1,0 +1,4 @@
+TITLE: Healthcare Gets New AI-Focused Playbooks
+SOURCE: https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks
+---
+Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.
