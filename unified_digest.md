@@ -92,6 +92,27 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-152654 - SonicWall SMA1000 Appliances
+**Vulnerability:** SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+
+**MITRE CWE:** CWE-288
+
+**References:** https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654
+
+### CVE-2026-139968 - Six Apart Movable Type
+**Vulnerability:** Six Apart Movable Type Code Injection Vulnerability
+
+**MITRE CWE:** CWE-94
+
+**References:** https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; https://movabletype.org/news/2026/12/mt-933-released.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139968
+
+### CVE-2026-155261 - Rocket Software Rocket Terminal Emulator
+**Vulnerability:** Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
+
+**MITRE CWE:** CWE-306, CWE-441
+
+**References:** https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261
+
 ### CVE-2026-156442 - Quantum CatDV
 **Vulnerability:** Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
 
@@ -280,24 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-288
 
 **References:** https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073
-
-### CVE-2026-41225 - F5 BIG-IP
-**Vulnerability:** F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
-
-**MITRE CWE:** CWE-648
-
-**References:** https://my.f5.com/manage/s/article/K000160916 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-41225
-
-### CVE-2025-54249 - Adobe Experience Manager
-**Vulnerability:** Adobe Experience Manager Server-Side Request Forgery Vulnerability
-
-**MITRE CWE:** CWE-918
-
-**References:** https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-54249
-
-### CVE-2025-4576 - Liferay Portal and DXP
-**Vulnerability:** Liferay Portal and DXP Cross-Site Scripting Vulnerability
-
-**MITRE CWE:** CWE-79
-
-**References:** https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576
