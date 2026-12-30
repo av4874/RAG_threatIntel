@@ -1,0 +1,4 @@
+TITLE: Why One-Size-Fits-All AI Governance Fails in APAC
+SOURCE: https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac
+---
+Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.
