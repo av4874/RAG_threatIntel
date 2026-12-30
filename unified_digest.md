@@ -92,6 +92,34 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-161211 - Validator Nu.Validator
+**Vulnerability:** Validator Nu.Validator Improper Control of Generation of Code Vulnerability
+
+**MITRE CWE:** CWE-73, CWE-94
+
+**References:** https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211
+
+### CVE-2026-52728 - pluginsGLPI GenericObject
+**Vulnerability:** pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
+
+**MITRE CWE:** CWE-78, CWE-94
+
+**References:** https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728
+
+### CVE-2020-15175 - GLPI Project / Teclib GLPI
+**Vulnerability:** Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
+
+**MITRE CWE:** CWE-552
+
+**References:** https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175
+
+### CVE-2026-149358 - CAREL boss Supervisors
+**Vulnerability:** CAREL boss Supervisors Use of Weak Credentials Vulnerability
+
+**MITRE CWE:** CWE-1391
+
+**References:** https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358
+
 ### CVE-2026-152654 - SonicWall SMA1000 Appliances
 **Vulnerability:** SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
 
@@ -273,31 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-347
 
 **References:** https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017
-
-### CVE-2025-29927 - Vercel Next.js
-**Vulnerability:** Vercel Next.js Improper Authorization Vulnerability
-
-**MITRE CWE:** CWE-285
-
-**References:** https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927
-
-### CVE-2026-86934 - Claris FileMaker Server
-**Vulnerability:** Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability
-
-**MITRE CWE:** CWE-693
-
-**References:** https://support.claris.com/s/answerview?anum=000049217&language=en_US ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-86934
-
-### CVE-2026-58072 - Veeam Service Provider Console
-**Vulnerability:** Veeam Service Provider Console Path Traversal Vulnerability
-
-**MITRE CWE:** CWE-22
-
-**References:** https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072
-
-### CVE-2026-58073 - Veeam Service Provider Console
-**Vulnerability:** Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
-
-**MITRE CWE:** CWE-288
-
-**References:** https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073
