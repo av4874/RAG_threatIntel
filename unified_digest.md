@@ -92,6 +92,62 @@ No dual-confirmed items in this run.
 
 ## KEV-Only (not covered by RAG lane)
 
+### CVE-2026-107105 - Trellix Trellix HX Console
+**Vulnerability:** Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
+
+**MITRE CWE:** CWE-288
+
+**References:** https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105
+
+### CVE-2026-149566 - Broadcom VMware vCenter
+**Vulnerability:** Broadcom VMware vCenter OS Command Injection Vulnerability
+
+**MITRE CWE:** CWE-78
+
+**References:** https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149566
+
+### CVE-2026-13403 - Trellix Trellix HX Console
+**Vulnerability:** Trellix HX Console Server-Side Request Forgery Vulnerability
+
+**MITRE CWE:** CWE-918
+
+**References:** https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403
+
+### CVE-2026-107101 - Trellix Trellix HX Console
+**Vulnerability:** Trellix HX Console Authentication Bypass by Spoofing Vulnerability
+
+**MITRE CWE:** CWE-290
+
+**References:** https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101
+
+### CVE-2026-94182 - PaperCut PaperCut NG/MF
+**Vulnerability:** PaperCut NG/MF Weak Authentication Vulnerability
+
+**MITRE CWE:** CWE-1390
+
+**References:** https://www.papercut.com/kb/Main/security-bulletin-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182
+
+### CVE-2026-160616 - PaperCut PaperCut NG/MF
+**Vulnerability:** PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability
+
+**MITRE CWE:** CWE-1220
+
+**References:** https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160616
+
+### CVE-2026-160618 - PaperCut NG/MF
+**Vulnerability:** PaperCut MF External Control of File Name or Path Vulnerability
+
+**MITRE CWE:** CWE-73
+
+**References:** https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160618
+
+### CVE-2026-160619 - PaperCut MF
+**Vulnerability:** PaperCut MF Deserialization of Untrusted Data Vulnerability
+
+**MITRE CWE:** CWE-502
+
+**References:** https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160619
+
 ### CVE-2026-161211 - Validator Nu.Validator
 **Vulnerability:** Validator Nu.Validator Improper Control of Generation of Code Vulnerability
 
@@ -245,59 +301,3 @@ No dual-confirmed items in this run.
 **MITRE CWE:** CWE-1188
 
 **References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111
-
-### CVE-2026-155112 - Mitel MiCollab
-**Vulnerability:** Mitel MiCollab OS Command Injection Vulnerability
-
-**MITRE CWE:** CWE-78
-
-**References:** https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155112
-
-### CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG)
-**Vulnerability:** Barracuda Email Security Gateway OS Command Injection Vulnerability
-
-**MITRE CWE:** CWE-78, CWE-306
-
-**References:** https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754
-
-### CVE-2026-154269 - Drupal Core
-**Vulnerability:** Drupal Core Missing Authorization Vulnerability
-
-**MITRE CWE:** CWE-862
-
-**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269
-
-### CVE-2026-133146 - Ping Identity PingAM
-**Vulnerability:** Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-
-**MITRE CWE:** CWE-184
-
-**References:** https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146
-
-### CVE-2022-32793 - Apple Multiple Products
-**Vulnerability:** Apple Multiple Products Out-of-Bounds Write Vulnerability
-
-**MITRE CWE:** CWE-787
-
-**References:** https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793
-
-### CVE-2022-26771 - Apple Multiple Products
-**Vulnerability:** Apple Multiple Products Out-of-Bounds Write Vulnerability
-
-**MITRE CWE:** CWE-787
-
-**References:** https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771
-
-### CVE-2024-3157 - Google Chromium
-**Vulnerability:** Google Chromium Out-of-Bounds Write Vulnerability
-
-**MITRE CWE:** CWE-787
-
-**References:** This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157
-
-### CVE-2026-120017 - SAP NetWeaver AS ABAP and ABAP Platform
-**Vulnerability:** SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
-
-**MITRE CWE:** CWE-347
-
-**References:** https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017
